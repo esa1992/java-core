@@ -1,3 +1,5 @@
+package main.java.university;
+
 public class TypesDemo {
     public static void main(String[] args) {
 

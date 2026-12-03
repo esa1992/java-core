@@ -1,14 +1,13 @@
-public class
-Account {
+package main.java.university;
+
+public class Account {
 
     int accDt;
     int accKt;
     int flag;
 
-    Account (int accDt, int accKt, int flag){
-        this.accKt = accKt;
+    Account (int accDt){
         this.accDt = accDt;
-        this.flag = flag;
     }
 
     void printAccounts () {

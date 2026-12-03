@@ -1,3 +1,5 @@
+package main.java.university;
+
 public class Book {
     String title;
     String author;

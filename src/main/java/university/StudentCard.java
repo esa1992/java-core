@@ -1,3 +1,5 @@
+package main.java.university;
+
 public class StudentCard {
     public static void main(String[] args) {
         String name = "Сергей" ;
