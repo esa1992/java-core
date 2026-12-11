@@ -1,7 +1,9 @@
 package companyNotification;
 
-public class PUSH extends Notification{
-    public void senText (String message) {
+public class PUSH implements NotificationInterface {
+
+    @Override
+    public void send(String message) {
         System.out.println("PUSH: " + message);
     }
 }

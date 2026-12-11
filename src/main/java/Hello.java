@@ -1,60 +1,52 @@
-import company.Developer;
-import company.Employee;
-import company.Manager;
-import companyNotification.Email;
-import companyNotification.Notification;
-import companyNotification.PUSH;
-import companyNotification.SMS;
+import companyNotification.*;
 import driver.Car;
-import geometric.*;
+import driver.Transport;
+import payment.CardPayment;
+import payment.PaymentMethod;
+import payment.QRPayment;
+//import geometric.*;
 
 public class Hello {
 
     public static void main(String[] args) {
 
-        Notification [] notifications = {
-                new SMS(),
-                new Email(),
-                new PUSH()
+        PaymentMethod [] paymentMethods = {
+                new CardPayment(),
+                new CardPayment(),
+                new QRPayment()
         };
 
-        for (Notification n : notifications) {
-            n.senText("Акция!");
+        for (PaymentMethod p : paymentMethods) {
+            p.pay(1500);
         }
 
 
+        /*NotificationInterface sms = new SMS();
+        NotificationInterface email = new Email();
+        NotificationInterface push = new PUSH();
 
+        NotificationInterface [] notificationInterfaces = {sms, email, push};
 
-        /*        Shape[] shapes = {
-                new Circle(2),
-                new Rectangle(3, 4)
+        for (NotificationInterface n : notificationInterfaces) {
+            n.send("Привет");
+        }*/
+
+    /*    Transport [] transports = {
+                new Car(60),
+                new Car(55)
         };
 
-        for (Shape s : shapes) {
-            System.out.println(s.area());
-        }*/
-/*
-        Employee r = new Employee("Тест");
-        System.out.println(r.getSalary());
-
-        Manager m = new Manager("Тест2", 5);
-        System.out.println(m.getSalary());
-
-        System.out.println(r.getSalary());
-        Employee e1 = new Manager("Тест3", 10);
-        System.out.println(e1.getSalary());
-
-        Employee e2 = new Developer("Тест4");
-        System.out.println(e2.getSalary());
-
-        Employee [] eArray =
-                { new Manager("Тест5", 6),
-                  new Developer("Тест6")};
-
-        for (Employee e5 : eArray ){
-            System.out.println(e5.getSalary());
+        for (Transport t : transports) {
+            t.move();
         }*/
 
+/*        geometric.Shape c = new Circle("Серый", 5);
 
+        System.out.println(c.area());
+
+        geometric.Shape [] shapes = {
+                new Circle("Красный", 4),
+                new Circle("Зеленый", 2)
+        };*/
     }
 }

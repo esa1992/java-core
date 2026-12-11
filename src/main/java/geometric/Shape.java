@@ -1,8 +1,17 @@
 package geometric;
 
-public class Shape {
+public abstract class Shape {
 
-    public double area () {
-        return 0;
+    private final String color;
+
+    Shape(String color) {
+        this.color = color;
     }
+
+    public String getColor() {
+        return color;
+    }
+
+    public abstract double area();
 }
+

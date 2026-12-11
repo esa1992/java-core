@@ -1,8 +1,9 @@
 package companyNotification;
 
-public class SMS extends Notification {
+public class SMS implements NotificationInterface {
+
     @Override
-    public void senText (String message) {
-        System.out.println("SMS: " + message);
+    public void send(String message) {
+        System.out.println("СМС: " + message);
     }
 }

@@ -2,14 +2,15 @@ package geometric;
 
 public class Circle extends Shape {
 
-    private int radius;
+    private double radius;
 
-    public Circle (int radius) {
+    public Circle(String color, double radius) {
+        super(color);
         this.radius = radius;
     }
 
-    public double area () {
+    @Override
+    public double area() {
         return Math.PI * radius * radius;
     }
-
 }

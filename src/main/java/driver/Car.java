@@ -1,15 +1,13 @@
 package driver;
 
-public class Car extends Vehicle {
+public class Car extends Transport {
 
-    private int seat;
-
-    public Car(String brand, int seat) {
-        super(brand);
-        this.seat = seat;
+    public Car(double speed) {
+        super(speed);
     }
 
-    public int getSeat() {
-        return seat;
+    @Override
+    public void move() {
+        System.out.println("Скорость: " + getSpeed());
     }
 }
