@@ -1,4 +1,6 @@
 import companyNotification.*;
+import devices.*;
+import driver.Bmw;
 import driver.Car;
 import driver.Transport;
 import payment.CardPayment;
@@ -10,43 +12,20 @@ public class Hello {
 
     public static void main(String[] args) {
 
-        PaymentMethod [] paymentMethods = {
-                new CardPayment(),
-                new CardPayment(),
-                new QRPayment()
-        };
+        Device lamp = new Lamp(false);
+        Device television = new Television(false);
+        Device airConditioner = new AirConditioner(false);
 
-        for (PaymentMethod p : paymentMethods) {
-            p.pay(1500);
-        }
+        Device [] devices = {lamp, television, airConditioner};
 
+        SmartHome.allState(devices);
 
-        /*NotificationInterface sms = new SMS();
-        NotificationInterface email = new Email();
-        NotificationInterface push = new PUSH();
+        lamp.turnOn();
 
-        NotificationInterface [] notificationInterfaces = {sms, email, push};
+        SmartHome.allState(devices);
 
-        for (NotificationInterface n : notificationInterfaces) {
-            n.send("Привет");
-        }*/
+        SmartHome.allOn(devices);
 
-    /*    Transport [] transports = {
-                new Car(60),
-                new Car(55)
-        };
-
-        for (Transport t : transports) {
-            t.move();
-        }*/
-
-/*        geometric.Shape c = new Circle("Серый", 5);
-
-        System.out.println(c.area());
-
-        geometric.Shape [] shapes = {
-                new Circle("Красный", 4),
-                new Circle("Зеленый", 2)
-        };*/
+        SmartHome.allState(devices);
     }
 }
