@@ -1,6 +1,6 @@
 package devices;
 
-public class Device implements SmartDevices {
+public non-sealed class Device implements SmartDevices {
     private boolean state;
 
     Device(boolean state) {

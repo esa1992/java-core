@@ -1,6 +1,6 @@
 package companyNotification;
 
-public class Email implements NotificationInterface {
+public class Email extends Notification implements NotificationInterface {
 
     @Override
     public void send(String message) {

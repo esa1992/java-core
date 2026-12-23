@@ -1,6 +1,6 @@
 package companyNotification;
 
-public class SMS implements NotificationInterface {
+public class SMS extends Notification implements NotificationInterface {
 
     @Override
     public void send(String message) {
