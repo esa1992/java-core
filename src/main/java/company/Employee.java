@@ -1,14 +1,17 @@
 package company;
 
+import java.io.IOException;
+
 public class Employee {
     private String name;
 
-    public Employee(String name) {
-        this.name = name;
+    public Employee(String name) throws EmployeeNameException {
+        if (name.isEmpty() || name.isBlank()){
+            throw new EmployeeNameException("Имя не может быть пустое");
+        }
     }
 
     public String getName () {
-        System.out.println("1");
         return name;
     }
 

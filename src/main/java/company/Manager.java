@@ -1,11 +1,11 @@
 package company;
 
-public class Manager extends Employee {
+public class Manager  {
 
     private int percent;
 
     public Manager(String name, int percent) {
-        super(name);
+
         this.percent = percent;
     }
 

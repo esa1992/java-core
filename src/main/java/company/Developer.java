@@ -1,8 +1,7 @@
 package company;
 
-public class Developer extends Employee {
+public class Developer {
     public Developer(String name) {
-        super(name);
     }
 
     public int getSalary () {
